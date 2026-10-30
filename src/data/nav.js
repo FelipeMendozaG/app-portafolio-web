@@ -1,39 +1,47 @@
 export default {
-    listnav:{
-        es:[
+    listnav: {
+        es: [
             {
-                url:'/',
-                text:'INICIO',
+                url: '/',
+                text: 'INICIO',
             },
             {
-                url:'acerca-de-felipe',
-                text:'ACERCA DE MI'
+                url: 'acerca-de-felipe',
+                text: 'ACERCA DE MÍ'
             },
             {
-                url:'proyectos',
-                text:'PROYECTOS'
+                url: 'experiencia',
+                text: 'EXPERIENCIA'
             },
             {
-                url:'contactame',
-                text:'CONTACTAME'
+                url: 'proyectos',
+                text: 'PROYECTOS'
+            },
+            {
+                url: 'contactame',
+                text: 'CONTÁCTAME'
             }
         ],
-        en:[
+        en: [
             {
-                url:'/',
-                text:'HOME',
+                url: '/',
+                text: 'HOME',
             },
             {
-                url:'acerca-de-felipe',
-                text:'ABOUT ME'
+                url: 'acerca-de-felipe',
+                text: 'ABOUT ME'
             },
             {
-                url:'proyectos',
-                text:'PROJECTS'
+                url: 'experiencia',
+                text: 'EXPERIENCE'
             },
             {
-                url:'contactame',
-                text:'CONTACT ME'
+                url: 'proyectos',
+                text: 'PROJECTS'
+            },
+            {
+                url: 'contactame',
+                text: 'CONTACT ME'
             }
         ]
     }

@@ -1,18 +1,28 @@
 {
-    "es":{
-        "name":"Felipe",
-        "lastname":"Mendoza Gutierrez",
-        "work":"Desarrollador Full - Stack",
-        "full_name":"Felipe Mendoza Gutierrez",
-        "github":"https://github.com/FelipeMendozaG",
-        "linkedin":"https://www.linkedin.com/in/felipe-mendoza-gutierrez-10a86b1bb/"
+    "es": {
+        "name": "Felipe",
+        "lastname": "Mendoza Gutiérrez",
+        "work": "Ingeniero de Software Backend | Desarrollador Backend Senior",
+        "full_name": "Felipe Mendoza Gutiérrez",
+        "tagline": "Full Stack · Cloud · DevOps",
+        "phone": "+51 924 844 470",
+        "email": "felipe188.mendoza@gmail.com",
+        "location": "Lima, Perú",
+        "experience": "5+ años de experiencia",
+        "github": "https://github.com/FelipeMendozaG",
+        "linkedin": "https://www.linkedin.com/in/felipe-mendoza-gutierrez-10a86b1bb/"
     },
-    "en":{
-        "name":"Felipe",
-        "lastname":"Mendoza Gutierrez",
-        "work":"Full-Stack Developer",
-        "full_name":"Felipe Mendoza Gutierrez",
-        "github":"https://github.com/FelipeMendozaG",
-        "linkedin":"https://www.linkedin.com/in/felipe-mendoza-gutierrez-10a86b1bb/"
+    "en": {
+        "name": "Felipe",
+        "lastname": "Mendoza Gutierrez",
+        "work": "Backend Software Engineer | Senior Backend Developer",
+        "full_name": "Felipe Mendoza Gutierrez",
+        "tagline": "Full Stack · Cloud · DevOps",
+        "phone": "+51 924 844 470",
+        "email": "felipe188.mendoza@gmail.com",
+        "location": "Lima, Peru",
+        "experience": "5+ years of experience",
+        "github": "https://github.com/FelipeMendozaG",
+        "linkedin": "https://www.linkedin.com/in/felipe-mendoza-gutierrez-10a86b1bb/"
     }
 }

@@ -7,7 +7,8 @@ const Proyects = ()=>{
     const projects = ProjectList[lang];
     return (
         <section id="proyectos" className="section-shell scroll-mt-16">
-            <div className="mb-10"><p className="eyebrow mb-3">03 / {lang === 'es' ? 'selección' : 'selected work'}</p>
+            <div className="mb-10">
+                <p className="eyebrow mb-3">04 / {lang === 'es' ? 'proyectos seleccionados' : 'selected work'}</p>
                 <h2 className="text-4xl font-semibold text-white sm:text-5xl">{lang === 'es' ? 'Proyectos destacados' : 'Selected projects'}</h2>
                 <p className="mt-4 max-w-xl text-slate-400">{lang === 'es' ? 'Algunas soluciones que he diseñado, construido y llevado a producción.' : 'A few solutions I have designed, built, and shipped.'}</p>
             </div>

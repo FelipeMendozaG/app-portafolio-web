@@ -25,7 +25,7 @@ const MyNavBar = () => {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((entry) => { if (entry.isIntersecting) setActiveSection(entry.target.id); });
         }, { rootMargin: '-35% 0px -55% 0px' });
-        ['/', 'acerca-de-felipe', 'proyectos', 'contactame'].forEach((id) => {
+        ['/', 'acerca-de-felipe', 'experiencia', 'proyectos', 'contactame'].forEach((id) => {
             const section = document.getElementById(id);
             if (section) observer.observe(section);
         });

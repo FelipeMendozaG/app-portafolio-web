@@ -1,23 +1,46 @@
-import AppValidDocument from '../assets/validator_documento_electronicos.png'
+import AppValidDocument from '../assets/validator_documento_electronicos.png';
 import aplicationwindow from '../assets/aplicacion.png';
-import aplicationdocument from '../assets/documentosvalidados.png'
+import aplicationdocument from '../assets/documentosvalidados.png';
 
-import aplicationMovil2 from '../assets/aplicacion2.png'
-import aplicationMovil3 from '../assets/aplicacion3.png'
-import aplicationMovil4 from '../assets/aplicacion4.png'
-import aplicationMovil5 from '../assets/aplicacion5.png'
-import aplicationMovil6 from '../assets/aplicacion6.png'
+import aplicationMovil2 from '../assets/aplicacion2.png';
+import aplicationMovil3 from '../assets/aplicacion3.png';
+import aplicationMovil4 from '../assets/aplicacion4.png';
+import aplicationMovil5 from '../assets/aplicacion5.png';
+import aplicationMovil6 from '../assets/aplicacion6.png';
 
-import aplicationdniruc from '../assets/APLICACIONRUCDNI1.png'
-import aplicationdniruc1 from '../assets/APLICACIONRUCDNI2.png'
+import aplicationdniruc from '../assets/APLICACIONRUCDNI1.png';
+import aplicationdniruc1 from '../assets/APLICACIONRUCDNI2.png';
 
-import ExportarPle from '../assets/exportarple.png'
+import appseasonmovil from '../assets/appseasonmovil.png';
+import ExportarPle from '../assets/exportarple.png';
 import { faJsSquare, faNodeJs, faCss3, faReact, faJs } from '@fortawesome/free-brands-svg-icons';
+
 export default {
     "es": [
         {
-            "title": "Validador de documentos electronicos",
-            "description": "Se desarrolle una aplicacion en electron.js para validar documentos electronicos. Realizo una conexion a un api de SUNAT",
+            "title": "Sistema Integral de Gestión de Cobranzas G2C",
+            "description": "API REST, panel administrativo web y app móvil en Flutter integrada con Niubiz, Izipay, Mercado Pago y facturación electrónica.",
+            "descriptionModal": "Diseñé y desarrollé la arquitectura completa del sistema integral de cobranzas y entregas G2C. La plataforma incluye una API REST robusta en Node.js, un panel administrativo web para liquidaciones y supervisión de rutas, y una aplicación móvil desarrollada en Flutter para agentes en campo. Se implementó integración directa con pasarelas de pago líderes (Niubiz, Izipay y Mercado Pago), control de roles y validación de comprobantes electrónicos con SUNAT.",
+            "skills": [
+                "Flutter",
+                "Node.js",
+                "SQL Server",
+                "Niubiz / Izipay",
+                "Docker"
+            ],
+            "github": "",
+            "video_url": "",
+            "image": appseasonmovil,
+            "galery": [
+                appseasonmovil
+            ],
+            "icons": [
+                faNodeJs, faJs
+            ]
+        },
+        {
+            "title": "Validador de documentos electrónicos SUNAT",
+            "description": "Aplicación de escritorio en Electron.js y React para validar comprobantes electrónicos y generar libros PLE compatibles con SUNAT.",
             "descriptionModal": "Desarrollé una aplicación utilizando Electron.js para validar documentos electrónicos, además de generar libros electrónicos compatibles con SUNAT. Esta aplicación se conecta de manera efectiva a la API de SUNAT para garantizar la autenticidad y validez de los documentos emitidos. Mi contribución abarca desde la concepción y el diseño de la aplicación hasta su implementación y pruebas, asegurando su funcionamiento óptimo y su capacidad para cumplir con los estándares exigidos por SUNAT.",
             "skills": [
                 "Electron",
@@ -36,8 +59,8 @@ export default {
             ]
         },
         {
-            "title": "App para ver partidos de futbol",
-            "description": "Desarrolle una aplicacion movil para ver partidos de futbol. Consumo un api realizado en nest js.",
+            "title": "App Móvil de Transmisión de Partidos",
+            "description": "Aplicación móvil en React Native conectada a una API en Nest.js y base de datos MongoDB para partidos de la UEFA Champions League.",
             "descriptionModal": "He desarrollado una aplicación móvil personalizada para seguir los partidos de la UEFA Champions League. Esta aplicación, construida con React Native, se conecta a una API en Nest.js respaldada por MongoDB. Implementé un proceso de scraping para obtener la información de los partidos de fútbol. La aplicación proporciona una experiencia fluida y receptiva, ofreciendo información actualizada sobre partidos, equipos y resultados en tiempo real.",
             "skills": [
                 "React Native",
@@ -56,13 +79,14 @@ export default {
             ]
         },
         {
-            "title": "API obtener RUC & DNI",
-            "description": "Api para servir informacion de ruc o dni",
-            "descriptionModal": "He desarrollado una aplicación utilizando Node.js y Express que ofrece servicios de validación de documentos de identidad, como DNI y RUC, para individuos y empresas registradas en el Perú. Esta aplicación proporciona una interfaz robusta y segura para verificar la autenticidad y validez de los documentos, permitiendo a los usuarios acceder rápidamente a información precisa y actualizada sobre personas y entidades comerciales. Con un enfoque en la eficiencia y la precisión de los datos, esta solución es ideal para integrarse en sistemas de gestión de clientes, plataformas de verificación de identidad y otros servicios relacionados con la identificación y validación de usuarios.",
+            "title": "API de Consulta RUC & DNI Perú",
+            "description": "API REST para consulta y validación de identidad y razones sociales de personas y empresas peruanas.",
+            "descriptionModal": "He desarrollado un servicio en Node.js y Express que ofrece servicios de validación de documentos de identidad, como DNI y RUC, para individuos y empresas registradas en el Perú. Esta aplicación proporciona una interfaz robusta y segura para verificar la autenticidad y validez de los documentos, permitiendo a los usuarios acceder rápidamente a información precisa y actualizada sobre personas y entidades comerciales.",
             "skills": [
                 "Node.js",
                 "Express",
-                "REST API"
+                "REST API",
+                "RUC / DNI"
             ],
             "github": "",
             "video_url": "",
@@ -77,9 +101,30 @@ export default {
     ],
     "en": [
         {
-            "title": "Electronic documents validator",
-            "description": "Developed an application in Electron.js to validate electronic documents. Established a connection to a SUNAT API.",
-            "descriptionModal": "I developed an application using Electron.js to validate electronic documents, as well as to generate electronic books compatible with SUNAT. This application effectively connects to the SUNAT API to ensure the authenticity and validity of the issued documents. My contribution spans from the conception and design of the application to its implementation and testing, ensuring its optimal performance and its ability to comply with SUNAT's standards.",
+            "title": "G2C Comprehensive Debt Collection System",
+            "description": "REST API, administrative web dashboard, and Flutter mobile app integrated with Niubiz, Izipay, Mercado Pago, and e-invoicing.",
+            "descriptionModal": "Architected and engineered the end-to-end G2C debt collection and field delivery system. The solution comprises a high-throughput Node.js REST API, an administrative web portal for reconciliation and route tracking, and a cross-platform mobile app built with Flutter for field agents. Includes integrations with leading payment gateways (Niubiz, Izipay, and Mercado Pago) and automated tax invoicing compliant with SUNAT standards.",
+            "skills": [
+                "Flutter",
+                "Node.js",
+                "SQL Server",
+                "Niubiz / Izipay",
+                "Docker"
+            ],
+            "github": "",
+            "video_url": "",
+            "image": appseasonmovil,
+            "galery": [
+                appseasonmovil
+            ],
+            "icons": [
+                faNodeJs, faJs
+            ]
+        },
+        {
+            "title": "SUNAT Electronic Documents Validator",
+            "description": "Desktop app in Electron.js & React for validating electronic tax documents and generating SUNAT-compatible PLE digital books.",
+            "descriptionModal": "I developed an application using Electron.js to validate electronic documents, as well as to generate electronic books compatible with SUNAT. This application effectively connects to the SUNAT API to ensure the authenticity and validity of the issued documents. My contribution spans from the conception and design of the application to its implementation and testing, ensuring its optimal performance and compliance with SUNAT's strict standards.",
             "skills": [
                 "Electron",
                 "Node.js",
@@ -97,9 +142,9 @@ export default {
             ]
         },
         {
-            "title": "Football match viewer app",
-            "description": "Developed a mobile application to watch football matches. Consumes an API created in Nest.js.",
-            "descriptionModal": "I have developed a personalized mobile application to follow UEFA Champions League matches. This application, built with React Native, connects to an API in Nest.js backed by MongoDB. I implemented a scraping process to obtain football match information. The application provides a smooth and responsive experience, offering updated information on matches, teams, and results in real time.",
+            "title": "Football Match Streaming Mobile App",
+            "description": "Mobile app built with React Native connected to a Nest.js API and MongoDB database for UEFA Champions League fixtures.",
+            "descriptionModal": "I developed a tailored mobile application to follow UEFA Champions League matches. Built with React Native, it interfaces with a Nest.js API backed by MongoDB. I implemented an automated web scraping pipeline to retrieve real-time fixture, team, and score updates with responsive UI and smooth animations.",
             "skills": [
                 "React Native",
                 "Nest.js",
@@ -117,13 +162,14 @@ export default {
             ]
         },
         {
-            "title": "API to obtain RUC & DNI",
-            "description": "API to serve RUC or DNI information",
-            "descriptionModal": "I have developed an application using Node.js and Express that offers validation services for identity documents such as DNI and RUC for individuals and companies registered in Peru. This application provides a robust and secure interface to verify the authenticity and validity of documents, allowing users to quickly access accurate and up-to-date information about individuals and commercial entities. With a focus on efficiency and data accuracy, this solution is ideal for integration into customer management systems, identity verification platforms, and other services related to user identification and validation.",
+            "title": "Peru RUC & DNI Verification API",
+            "description": "REST API service for fast querying and verification of Peruvian national identity cards (DNI) and corporate tax IDs (RUC).",
+            "descriptionModal": "Developed a high-efficiency microservice using Node.js and Express that provides real-time verification for Peruvian identity documents (DNI and RUC) for individuals and registered businesses. Designed for easy plug-and-play integration into CRM, ERP, and checkout onboarding workflows.",
             "skills": [
                 "Node.js",
                 "Express",
-                "REST API"
+                "REST API",
+                "RUC / DNI"
             ],
             "github": "",
             "video_url": "",
@@ -136,4 +182,4 @@ export default {
             ]
         }
     ]
-}
+};

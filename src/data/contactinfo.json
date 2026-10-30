@@ -1,10 +1,20 @@
 {
     "es": {
-        "title": "¡Contáctame!",
-        "description": "¡No dudes en contactarme para cualquier consulta o oportunidad! También puedes descargar mi CV."
+        "title": "¡Escríbeme un correo!",
+        "subtitle": "Disponible para nuevos desafíos",
+        "description": "Disponible para roles de Ingeniería de Software Backend, Desarrollador Senior o consultorías técnicas. Escríbeme o descarga mi CV actualizado.",
+        "phone": "+51 924 844 470",
+        "email": "felipe188.mendoza@gmail.com",
+        "location": "Lima, Perú",
+        "whatsapp": "https://wa.me/51924844470"
     },
     "en": {
-        "title": "Contact Me!",
-        "description": "Feel free to contact me for any inquiries or opportunities! You can also download my CV."
+        "title": "Send me an email!",
+        "subtitle": "Available for new challenges",
+        "description": "Available for Backend Software Engineering roles, Senior Developer positions, or technical consulting. Reach out or download my updated CV.",
+        "phone": "+51 924 844 470",
+        "email": "felipe188.mendoza@gmail.com",
+        "location": "Lima, Peru",
+        "whatsapp": "https://wa.me/51924844470"
     }
 }

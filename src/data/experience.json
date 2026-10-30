@@ -1,0 +1,205 @@
+{
+    "es": {
+        "title": "Experiencia Laboral",
+        "subtitle": "Más de 5 años diseñando arquitecturas backend de alto rendimiento, integrando pasarelas de pago y liderando soluciones en la nube.",
+        "education_title": "Educación y Formación",
+        "domains_title": "Dominio de Negocio & Especialización",
+        "jobs": [
+            {
+                "role": "Desarrollador Full Stack",
+                "company": "Rapid Value Consulting S.A.C.",
+                "period": "Ago 2024 – Actualidad",
+                "badge": "Actual",
+                "location": "Lima, Perú",
+                "summary": "Desarrollo y mantenimiento de plataformas de comercio electrónico y aplicaciones empresariales de alta concurrencia.",
+                "achievements": [
+                    "Desarrollo y mantenimiento de plataformas e-commerce y sistemas empresariales con Angular, Next.js, Vue.js, NestJS, Java, Ruby on Rails, MySQL, PostgreSQL y SQL Server.",
+                    "Implementación de APIs REST seguras con autenticación JWT y control de acceso granular basado en roles (RBAC).",
+                    "Integración de sistemas internos y externos con mejoras clave de SEO técnico y rendimiento web para optimizar la experiencia de usuario.",
+                    "Despliegues automatizados en Google Cloud Platform (GCP) utilizando Docker y flujos de integración continua (CI/CD).",
+                    "Desarrollo de integraciones y aplicaciones OCR con modelos de IA (Gemini) en Google App Scripts."
+                ],
+                "skills": ["NestJS", "Angular", "Next.js", "Java", "GCP", "Docker", "Gemini AI", "PostgreSQL", "CI/CD"]
+            },
+            {
+                "role": "Desarrollador de Software Freelance",
+                "company": "Pull Creativo Comunicaciones S.A.C.",
+                "period": "Jul 2024 – Ago 2024",
+                "badge": "Freelance",
+                "location": "Lima, Perú",
+                "summary": "Modernización de infraestructura web, migración de versión de framework e integración de pasarela de pagos.",
+                "achievements": [
+                    "Migración integral de plataforma empresarial Laravel de la versión 5 a la versión 11, modernizando el código base y fortaleciendo su estabilidad.",
+                    "Integración exitosa de la API de pagos Culqi, optimizando la latencia transaccional y el rendimiento del sistema."
+                ],
+                "skills": ["Laravel 11", "PHP", "Culqi API", "MySQL", "REST API", "Optimización"]
+            },
+            {
+                "role": "Desarrollador de Software",
+                "company": "Business IT Solutions Perú E.I.R.L.",
+                "period": "Feb 2021 – Ago 2024",
+                "badge": "3.5 Años",
+                "location": "Lima, Perú",
+                "summary": "Arquitectura backend, optimización de base de datos de alto volumen y desarrollo integral de sistemas empresariales.",
+                "achievements": [
+                    "Optimización crítica de proceso de importación masiva de +100,000 registros, reduciendo el tiempo de ejecución de ~48 horas a 2.5 minutos (−99.91%).",
+                    "Diseño y desarrollo del sistema integral de cobranzas G2C: API REST, panel administrativo web y aplicación móvil en Flutter.",
+                    "Integración de plataformas con pasarelas de pago Niubiz, Izipay y Mercado Pago, junto con sistemas de facturación electrónica SUNAT.",
+                    "Liderazgo técnico en proyectos para cuentas corporativas como MasterHouse y AIB (planificación, estimaciones y coordinación con clientes).",
+                    "Despliegue de aplicaciones y microservicios en entornos Linux y Windows con Docker y Google Cloud Platform."
+                ],
+                "skills": ["Node.js", "Flutter", "SQL Server", "Niubiz", "Izipay", "Mercado Pago", "Docker", "GCP"]
+            },
+            {
+                "role": "Implementador ERP y Soporte Técnico",
+                "company": "Bits & System Solutions S.A.C.",
+                "period": "Ago 2019 – Feb 2021",
+                "badge": "1.5 Años",
+                "location": "Lima, Perú",
+                "summary": "Configuración y puesta en marcha de módulos ERP corporativos, asegurando continuidad operativa.",
+                "achievements": [
+                    "Implementación de sistemas ERP y configuración de módulos críticos de ventas, compras, cobranzas, almacenes y facturación electrónica.",
+                    "Soporte técnico especializado a más de 10 clientes corporativos, resolviendo incidencias complejas y garantizando operatividad continua.",
+                    "Administración de copias de respaldo (backups) y mantenimiento preventivo/correctivo de ambientes productivos."
+                ],
+                "skills": ["ERP", "Facturación Electrónica", "SQL", "Soporte Corporativo", "Sistemas de Gestión"]
+            }
+        ],
+        "education": [
+            {
+                "title": "Ingeniería de Sistemas Computacionales",
+                "institution": "Universidad Privada del Norte (UPN)",
+                "period": "2022 – Actualidad",
+                "status": "En curso",
+                "location": "Lima, Perú"
+            },
+            {
+                "title": "Técnico en Computación e Informática",
+                "institution": "IESTP Gilda Liliana Ballivián Rosado",
+                "period": "2018 – 2020",
+                "status": "Titulado / Graduado",
+                "location": "Lima, Perú"
+            }
+        ],
+        "domains": [
+            {
+                "title": "Pasarelas de Pago",
+                "desc": "Integración y conciliación de Niubiz, Izipay, Mercado Pago y Culqi con webhooks y flujos transaccionales seguros."
+            },
+            {
+                "title": "Optimización Masiva",
+                "desc": "Aceleración de -99.91% en procesamiento masivo de datos (+100k registros), tuning de queries y stored procedures."
+            },
+            {
+                "title": "Facturación Electrónica",
+                "desc": "Emisión, validación y libros electrónicos SUNAT cumpliendo con estándares tributarios UBL 2.1."
+            },
+            {
+                "title": "Cloud, DevOps & IA",
+                "desc": "Despliegues en Google Cloud Platform (GCP) con Docker, pipelines CI/CD y soluciones OCR con IA (Gemini)."
+            }
+        ]
+    },
+    "en": {
+        "title": "Work Experience",
+        "subtitle": "Over 5 years designing high-performance backend architectures, integrating payment systems, and leading cloud solutions.",
+        "education_title": "Education & Academic Background",
+        "domains_title": "Business Domain & Core Expertise",
+        "jobs": [
+            {
+                "role": "Full Stack Developer",
+                "company": "Rapid Value Consulting S.A.C.",
+                "period": "Aug 2024 – Present",
+                "badge": "Current",
+                "location": "Lima, Peru",
+                "summary": "Development and maintenance of high-traffic e-commerce platforms and mission-critical enterprise applications.",
+                "achievements": [
+                    "Developed and maintained e-commerce platforms and enterprise systems using Angular, Next.js, Vue.js, NestJS, Java, Ruby on Rails, MySQL, PostgreSQL, and SQL Server.",
+                    "Implemented secure REST APIs with JWT authentication and role-based access control (RBAC) across critical services.",
+                    "Integrated internal and external systems with technical SEO and web performance optimizations to improve UX and conversion.",
+                    "Managed automated deployments on Google Cloud Platform (GCP) with Docker and CI/CD pipelines.",
+                    "Developed custom OCR integrations and intelligent automations using AI models (Gemini) in Google App Scripts."
+                ],
+                "skills": ["NestJS", "Angular", "Next.js", "Java", "GCP", "Docker", "Gemini AI", "PostgreSQL", "CI/CD"]
+            },
+            {
+                "role": "Freelance Software Developer",
+                "company": "Pull Creativo Comunicaciones S.A.C.",
+                "period": "Jul 2024 – Aug 2024",
+                "badge": "Freelance",
+                "location": "Lima, Peru",
+                "summary": "Modernization of enterprise platform architecture and digital payment gateway integration.",
+                "achievements": [
+                    "Executed full platform migration in Laravel from version 5 to 11, modernizing the codebase and enhancing stability.",
+                    "Integrated Culqi payment gateway API and optimized database query execution."
+                ],
+                "skills": ["Laravel 11", "PHP", "Culqi API", "MySQL", "REST API", "Optimization"]
+            },
+            {
+                "role": "Software Developer",
+                "company": "Business IT Solutions Perú E.I.R.L.",
+                "period": "Feb 2021 – Aug 2024",
+                "badge": "3.5 Years",
+                "location": "Lima, Peru",
+                "summary": "Enterprise backend architecture, high-volume database query optimization, and end-to-end software solutions.",
+                "achievements": [
+                    "Optimized critical bulk data import of +100,000 records, slashing processing time from ~48 hours to just 2.5 minutes (−99.91%).",
+                    "Designed and built comprehensive G2C collections system: REST API, administrative web dashboard, and Flutter mobile app.",
+                    "Integrated payment gateways including Niubiz, Izipay, and Mercado Pago, plus SUNAT electronic invoicing systems.",
+                    "Served as technical lead on accounts such as MasterHouse and AIB (sprint planning, estimations, and client coordination).",
+                    "Deployed and maintained Linux and Windows containerized environments using Docker and Google Cloud Platform."
+                ],
+                "skills": ["Node.js", "Flutter", "SQL Server", "Niubiz", "Izipay", "Mercado Pago", "Docker", "GCP"]
+            },
+            {
+                "role": "ERP Implementer & Technical Support",
+                "company": "Bits & System Solutions S.A.C.",
+                "period": "Aug 2019 – Feb 2021",
+                "badge": "1.5 Years",
+                "location": "Lima, Peru",
+                "summary": "Configuration and rollout of corporate ERP systems, ensuring business continuity.",
+                "achievements": [
+                    "Implemented enterprise ERP software and configured sales, purchasing, collections, inventory, and electronic invoicing modules.",
+                    "Provided tier-2/3 technical support to 10+ corporate clients, resolving complex operational incidents.",
+                    "Managed database backup procedures and maintained high-reliability production environments."
+                ],
+                "skills": ["ERP", "Electronic Invoicing", "SQL", "Enterprise Support", "Business Systems"]
+            }
+        ],
+        "education": [
+            {
+                "title": "B.S. in Computer Systems Engineering",
+                "institution": "Universidad Privada del Norte (UPN)",
+                "period": "2022 – Present",
+                "status": "In Progress",
+                "location": "Lima, Peru"
+            },
+            {
+                "title": "Associate Degree in Computer Science & IT",
+                "institution": "IESTP Gilda Liliana Ballivián Rosado",
+                "period": "2018 – 2020",
+                "status": "Graduated",
+                "location": "Lima, Peru"
+            }
+        ],
+        "domains": [
+            {
+                "title": "Payment Gateways",
+                "desc": "Production integrations with Niubiz, Izipay, Mercado Pago, and Culqi including webhooks and reconciliation."
+            },
+            {
+                "title": "Mass Bulk Optimization",
+                "desc": "Achieved -99.91% time reduction processing +100k records via query tuning, indexing, and stored procedures."
+            },
+            {
+                "title": "Electronic Invoicing",
+                "desc": "SUNAT compliant e-billing, invoice validation, and electronic ledger generation (UBL 2.1 standard)."
+            },
+            {
+                "title": "Cloud, DevOps & AI",
+                "desc": "Google Cloud Platform (GCP) with Docker, automated CI/CD pipelines, and OCR with Gemini AI models."
+            }
+        ]
+    }
+}
+

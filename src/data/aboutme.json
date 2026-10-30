@@ -1,12 +1,16 @@
 {
-    "es":{
-        "title":"Acerca de mi",
-        "aboutme":"¡Hola! Soy Felipe Mendoza, un apasionado programador backend con tres años de experiencia en el mundo del desarrollo de software. Mi enfoque está en crear soluciones sólidas y eficientes para desafíos técnicos. Cuando no estoy codificando, me encanta explorar nuevas tecnologías y mejorar mis habilidades constantemente.",
-        "end":"Estoy emocionado por lo que depara el futuro y ansioso por colaborar en proyectos interesantes."
+    "es": {
+        "title": "Acerca de mí",
+        "role": "Ingeniero de Software Full Stack & Backend Senior",
+        "aboutme": "Ingeniero de Software Full Stack con más de 5 años de experiencia en el diseño de APIs REST, arquitectura de sistemas empresariales e integraciones de pasarelas de pago utilizando Node.js, NestJS, Java (Spring), Laravel, Next.js y Angular.",
+        "highlight": "Destaco por la optimización de alto rendimiento, habiendo reducido procesos de importación masiva de +100,000 registros de 48 horas a solo 2.5 minutos (−99.91%). He liderado la mejora continua de proyectos e-commerce de punta a punta para clientes corporativos, implementando mejoras clave de SEO y rendimiento.",
+        "end": "Amplio dominio en despliegues e infraestructura con Google Cloud Platform (GCP) y Docker, combinando solidez técnica con coordinación directa con stakeholders y clientes corporativos."
     },
-    "en":{
-        "title":"About Me",
-        "aboutme":"Hello! I'm Felipe Mendoza, a passionate backend programmer with three years of experience in the world of software development. My focus is on creating robust and efficient solutions for technical challenges. When I'm not coding, I love exploring new technologies and continually improving my skills.",
-        "end":"I'm excited about what the future holds and eager to collaborate on interesting projects."
+    "en": {
+        "title": "About Me",
+        "role": "Full Stack Software Engineer & Senior Backend",
+        "aboutme": "Full Stack Software Engineer with over 5 years of experience designing REST APIs, enterprise system architectures, and payment gateway integrations using Node.js, NestJS, Java (Spring), Laravel, Next.js, and Angular.",
+        "highlight": "Known for high-performance optimization, having reduced a mass data import process of +100,000 records from ~48 hours to just 2.5 minutes (−99.91%). I have led continuous end-to-end e-commerce improvements for corporate clients, implementing key SEO and performance upgrades.",
+        "end": "Broad expertise in cloud deployments and infrastructure with Google Cloud Platform (GCP) and Docker, combining technical rigor with direct collaboration with corporate stakeholders and clients."
     }
 }

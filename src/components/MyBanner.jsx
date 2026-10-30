@@ -6,14 +6,30 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useLangProject } from '../app/store-zustand';
 import { motion } from 'framer-motion';
 import { faArrowUpRightFromSquare, faFileArrowDown } from '@fortawesome/free-solid-svg-icons';
-import pdfcv from '../assets/cv/CV-FELIPE-MENDOZA-2024.pdf';
+import pdfcv from '../assets/cv/CV_Felipe_Mendoza_Gutierrez_2026.pdf';
+
 const MyBanner = () => {
     const [
         lang
     ] = useLangProject(state => [
         state.lang
     ]);
-    const { full_name, work, github } = profile[lang];
+    const { full_name, work, github, experience } = profile[lang];
+
+    const typewriterStrings = lang === 'es' 
+        ? [
+            'Ingeniero de Software Backend',
+            'Desarrollador Backend Senior',
+            'Full Stack · Cloud · DevOps',
+            'Especialista en APIs REST & Pasarelas'
+        ]
+        : [
+            'Backend Software Engineer',
+            'Senior Backend Developer',
+            'Full Stack · Cloud · DevOps',
+            'REST APIs & Payment Gateways Specialist'
+        ];
+
     return (
         <section id='/' className="section-shell relative flex min-h-[720px] scroll-mt-20 items-center pt-32 overflow-hidden">
             {/* Iluminación ambiental de fondo */}
@@ -30,19 +46,19 @@ const MyBanner = () => {
                         <span>{lang === 'es' ? 'Disponible para nuevos proyectos' : 'Available for new projects'}</span>
                     </div>
 
-                    <p className="eyebrow mb-5">&#47;&#47; {lang === 'es' ? 'ingeniería de software & audio dsp' : 'software engineering & audio dsp'}</p>
+                    <p className="eyebrow mb-5">&#47;&#47; {lang === 'es' ? 'ingeniería de software backend · cloud · devops' : 'backend software engineering · cloud · devops'}</p>
                     <h1 className="max-w-3xl text-5xl font-semibold leading-[.98] tracking-tight sm:text-7xl">
                         <span className="bg-gradient-to-r from-white via-slate-100 to-slate-400 bg-clip-text text-transparent">{full_name}</span>
                     </h1>
                     <p className="mt-7 max-w-xl text-lg leading-relaxed text-slate-400">
                         {lang === 'es'
-                            ? 'Construyo productos digitales robustos, aplicaciones web/móviles y algoritmos de procesamiento de audio en tiempo real.'
-                            : 'I build robust digital products, web/mobile applications, and real-time audio processing algorithms.'}
+                            ? 'Ingeniero de Software con más de 5 años de experiencia construyendo arquitecturas backend de alto rendimiento, optimización de datos masivos (+100k registros a 2.5 min), pasarelas de pago e infraestructura Cloud con GCP y Docker.'
+                            : 'Software Engineer with over 5 years of experience building high-performance backend architectures, bulk data optimization (+100k records in 2.5 min), payment gateways, and Cloud infrastructure with GCP and Docker.'}
                     </p>
 
                     <div className="mt-6 flex max-w-md items-center gap-3 rounded-xl border border-white/10 bg-black/30 px-4 py-3 font-mono text-xs text-slate-300 backdrop-blur-md shadow-inner">
                         <span className="text-emerald font-bold">$</span>
-                        <Typewriter options={{ strings: [work], autoStart: true, loop: true, delay: 50, deleteSpeed: 25 }} />
+                        <Typewriter options={{ strings: typewriterStrings, autoStart: true, loop: true, delay: 45, deleteSpeed: 25 }} />
                     </div>
 
                     <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -70,7 +86,7 @@ const MyBanner = () => {
                             className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.03] px-4 py-3.5 font-semibold text-slate-300 transition hover:-translate-y-0.5 hover:border-cyan/50 hover:text-white"
                         >
                             <FontAwesomeIcon icon={faFileArrowDown} className="text-sm text-cyan" />
-                            <span>{lang === 'es' ? 'Ver CV' : 'View CV'}</span>
+                            <span>{lang === 'es' ? 'Descargar CV 2026' : 'Download CV 2026'}</span>
                         </a>
                     </div>
                 </motion.div>
@@ -82,14 +98,15 @@ const MyBanner = () => {
                         <div className="absolute bottom-6 left-6 right-6 rounded-2xl border border-white/10 bg-ink/85 p-4 backdrop-blur-md shadow-lg">
                             <p className="font-mono text-xs text-cyan font-medium">{work}</p>
                             <p className="mt-1 flex items-center justify-between text-xs text-slate-300">
-                                <span>Lima, Peru</span>
-                                <span className="font-mono text-slate-400">© 2025-2026</span>
+                                <span>Lima, Perú</span>
+                                <span className="font-mono text-emerald font-semibold">{experience}</span>
                             </p>
                         </div>
                     </div>
                 </motion.div>
             </div>
         </section>
-    )
-}
+    );
+};
+
 export default MyBanner;
