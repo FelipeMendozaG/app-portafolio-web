@@ -1,10 +1,13 @@
 import { useLangProject } from "../../app/store-zustand";
 import CardProject from "../../components/CardProject";
 import ProjectList from '../../data/project';
+import GitHubRepos from "../../components/GitHubRepos";
 import { motion } from 'framer-motion';
-const Proyects = ()=>{
-    const [lang] = useLangProject(state=>[state.lang]);
+
+const Proyects = () => {
+    const [lang] = useLangProject(state => [state.lang]);
     const projects = ProjectList[lang];
+
     return (
         <section id="proyectos" className="section-shell scroll-mt-16">
             <div className="mb-10">
@@ -19,7 +22,11 @@ const Proyects = ()=>{
                     </motion.div>
                 ))}
             </div>
+
+            {/* Repositorios públicos sincronizados en vivo con GitHub */}
+            <GitHubRepos />
         </section>
-    )
-}
+    );
+};
+
 export default Proyects;

@@ -88,7 +88,7 @@ export default {
                 "REST API",
                 "RUC / DNI"
             ],
-            "github": "",
+            "github": "https://github.com/FelipeMendozaG/api-node-ruc",
             "video_url": "",
             "image": aplicationdniruc,
             "galery": [
@@ -171,7 +171,7 @@ export default {
                 "REST API",
                 "RUC / DNI"
             ],
-            "github": "",
+            "github": "https://github.com/FelipeMendozaG/api-node-ruc",
             "video_url": "",
             "image": aplicationdniruc,
             "galery": [
