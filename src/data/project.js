@@ -18,10 +18,35 @@ import studyCanva from '../assets/chepita-study/canva-editor.png';
 import studyBmc from '../assets/chepita-study/bmc-editor.png';
 import studyConceptMap from '../assets/chepita-study/concept-map-editor.png';
 import studyPromptBuilder from '../assets/chepita-study/prompt-builder.png';
+import renderEditor3d from '../assets/chepita-render/editor-3d.png';
+import renderAiDrawer from '../assets/chepita-render/asistente-ia.png';
+import renderAiConfig from '../assets/chepita-render/configuracion-ia.png';
 import { faJsSquare, faNodeJs, faCss3, faReact, faJs } from '@fortawesome/free-brands-svg-icons';
 
 export default {
     "es": [
+        {
+            "title": "Chepita Render — Modelador 3D Paramétrico con IA",
+            "description": "Modelador 3D paramétrico web local-first con React 19, TypeScript, Three.js y Zustand, con cotas en escala real, gizmos interactivos, persistencia en IndexedDB y asistente IA con Google Gemini.",
+            "descriptionModal": "Desarrollé Chepita Render (app-render-chepita), un modelador 3D paramétrico web local-first construido con React 19, TypeScript estricto, Vite, Zustand y Three.js encapsulado. Permite diseñar muebles y piezas a escala real (mm, cm, m) mediante primitivas paramétricas, objetos rápidos drag-and-drop, gizmos de mover/rotar/escalar, cotas dinámicas, materiales PBR y capas jerárquicas con Undo/Redo transaccional en IndexedDB. Integra además un Asistente IA conversacional con Google Gemini que genera planes validados y ejecutables de forma atómica y reversible.",
+            "skills": [
+                "Three.js",
+                "React 19",
+                "TypeScript",
+                "Zustand",
+                "Google Gemini AI",
+                "IndexedDB"
+            ],
+            "github": "https://github.com/FelipeMendozaG/app-chepe-render",
+            "video_url": "",
+            "image": renderEditor3d,
+            "galery": [
+                renderEditor3d, renderAiDrawer, renderAiConfig
+            ],
+            "icons": [
+                faReact, faJs, faCss3
+            ]
+        },
         {
             "title": "Chepita Study — Suite Visual y Constructor de Prompts",
             "description": "Aplicación web 100% frontend en Next.js 16, TypeScript, Konva y React Flow para crear mapas conceptuales, Business Model Canvas, láminas tipo Canva y prompts académicos con persistencia en IndexedDB.",
@@ -127,6 +152,28 @@ export default {
         }
     ],
     "en": [
+        {
+            "title": "Chepita Render — Parametric 3D Modeler with AI",
+            "description": "Local-first parametric 3D web modeler built with React 19, TypeScript, Three.js, and Zustand, featuring real-scale dimensions, interactive gizmos, IndexedDB persistence, and a Google Gemini AI assistant.",
+            "descriptionModal": "Built Chepita Render (app-render-chepita), a local-first parametric 3D web modeler powered by React 19, strict TypeScript, Vite, Zustand, and encapsulated Three.js. It enables real-scale furniture and part design (mm, cm, m) via parametric primitives, drag-and-drop quick objects, move/rotate/scale gizmos, dynamic dimensions, PBR materials, and hierarchical layers with transactional Undo/Redo in IndexedDB. Also integrates a conversational Google Gemini AI Assistant that generates validated plans executed atomically and reversibly.",
+            "skills": [
+                "Three.js",
+                "React 19",
+                "TypeScript",
+                "Zustand",
+                "Google Gemini AI",
+                "IndexedDB"
+            ],
+            "github": "https://github.com/FelipeMendozaG/app-chepe-render",
+            "video_url": "",
+            "image": renderEditor3d,
+            "galery": [
+                renderEditor3d, renderAiDrawer, renderAiConfig
+            ],
+            "icons": [
+                faReact, faJs, faCss3
+            ]
+        },
         {
             "title": "Chepita Study — Visual Suite & Prompt Builder",
             "description": "100% frontend web app built with Next.js 16, TypeScript, Konva, and React Flow to create concept maps, Business Model Canvas, Canva-style designs, and academic prompts with IndexedDB persistence.",
