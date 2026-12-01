@@ -27,8 +27,18 @@ const CardProject = ({ project, index = 0 }) => {
                     className="h-60 w-full object-cover transition-transform duration-500 group-hover:scale-105" 
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" />
-                <div className="absolute top-4 right-4 rounded-full border border-white/10 bg-ink/70 px-3 py-1 font-mono text-[11px] text-cyan backdrop-blur-md">
-                    {projectNumber} / CASE
+                <div className="absolute top-4 left-4 right-4 flex items-center justify-between gap-2">
+                    {project.category ? (
+                        <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald/25 bg-ink/75 px-3 py-1 font-mono text-[11px] text-emerald backdrop-blur-md">
+                            <span className="h-1.5 w-1.5 rounded-full bg-emerald" />
+                            {project.category}
+                        </span>
+                    ) : (
+                        <span />
+                    )}
+                    <div className="rounded-full border border-white/10 bg-ink/75 px-3 py-1 font-mono text-[11px] text-cyan backdrop-blur-md">
+                        {projectNumber} / CASE
+                    </div>
                 </div>
             </div>
 
@@ -73,6 +83,7 @@ CardProject.propTypes = {
     project: PropTypes.shape({ 
         image: PropTypes.string, 
         title: PropTypes.string, 
+        category: PropTypes.string,
         description: PropTypes.string, 
         skills: PropTypes.arrayOf(PropTypes.string),
         galery: PropTypes.array
