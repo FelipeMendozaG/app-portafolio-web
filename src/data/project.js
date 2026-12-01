@@ -13,10 +13,37 @@ import aplicationdniruc1 from '../assets/APLICACIONRUCDNI2.png';
 
 import appseasonmovil from '../assets/appseasonmovil.png';
 import ExportarPle from '../assets/exportarple.png';
+import studyDashboard from '../assets/chepita-study/dashboard.png';
+import studyCanva from '../assets/chepita-study/canva-editor.png';
+import studyBmc from '../assets/chepita-study/bmc-editor.png';
+import studyConceptMap from '../assets/chepita-study/concept-map-editor.png';
+import studyPromptBuilder from '../assets/chepita-study/prompt-builder.png';
 import { faJsSquare, faNodeJs, faCss3, faReact, faJs } from '@fortawesome/free-brands-svg-icons';
 
 export default {
     "es": [
+        {
+            "title": "Chepita Study — Suite Visual y Constructor de Prompts",
+            "description": "Aplicación web 100% frontend en Next.js 16, TypeScript, Konva y React Flow para crear mapas conceptuales, Business Model Canvas, láminas tipo Canva y prompts académicos con persistencia en IndexedDB.",
+            "descriptionModal": "Desarrollé Chepita Study (app-study-chepita), una plataforma 100% frontend construida con Next.js 16 (App Router), React 19, TypeScript estricto y Tailwind CSS, con persistencia local en IndexedDB (Dexie.js) y soporte Docker. Incluye 6 espacios visuales (Mapas Conceptuales, Flujo, Ishikawa y Carriles sobre @xyflow/react; Business Model Canvas con @dnd-kit; y Editor Libre tipo Canva sobre Konva), además de un Constructor y Guía Interactiva de Prompts con medidor de calidad y exportación universal a PNG, JPG, PDF y HTML5 autocontenido.",
+            "skills": [
+                "Next.js 16",
+                "TypeScript",
+                "React Flow",
+                "Konva",
+                "IndexedDB",
+                "Tailwind CSS"
+            ],
+            "github": "https://github.com/FelipeMendozaG/app-chepita-tool-study",
+            "video_url": "",
+            "image": studyDashboard,
+            "galery": [
+                studyDashboard, studyCanva, studyBmc, studyConceptMap, studyPromptBuilder
+            ],
+            "icons": [
+                faReact, faJs, faCss3
+            ]
+        },
         {
             "title": "Sistema Integral de Gestión de Cobranzas G2C",
             "description": "API REST, panel administrativo web y app móvil en Flutter integrada con Niubiz, Izipay, Mercado Pago y facturación electrónica.",
@@ -100,6 +127,28 @@ export default {
         }
     ],
     "en": [
+        {
+            "title": "Chepita Study — Visual Suite & Prompt Builder",
+            "description": "100% frontend web app built with Next.js 16, TypeScript, Konva, and React Flow to create concept maps, Business Model Canvas, Canva-style designs, and academic prompts with IndexedDB persistence.",
+            "descriptionModal": "Built Chepita Study (app-study-chepita), a 100% frontend platform powered by Next.js 16 (App Router), React 19, strict TypeScript, and Tailwind CSS, featuring local IndexedDB persistence (Dexie.js) and Docker support. It integrates 6 visual workspaces (Concept Maps, Flowcharts, Ishikawa, and Swimlanes on @xyflow/react; Business Model Canvas with @dnd-kit; and a Canva-style freeform editor on Konva), plus an Interactive Prompt Builder with a quality meter and universal export to PNG, JPG, PDF, and self-contained HTML5.",
+            "skills": [
+                "Next.js 16",
+                "TypeScript",
+                "React Flow",
+                "Konva",
+                "IndexedDB",
+                "Tailwind CSS"
+            ],
+            "github": "https://github.com/FelipeMendozaG/app-chepita-tool-study",
+            "video_url": "",
+            "image": studyDashboard,
+            "galery": [
+                studyDashboard, studyCanva, studyBmc, studyConceptMap, studyPromptBuilder
+            ],
+            "icons": [
+                faReact, faJs, faCss3
+            ]
+        },
         {
             "title": "G2C Comprehensive Debt Collection System",
             "description": "REST API, administrative web dashboard, and Flutter mobile app integrated with Niubiz, Izipay, Mercado Pago, and e-invoicing.",
